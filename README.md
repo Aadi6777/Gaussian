@@ -9,8 +9,14 @@ To write a program to find the solution of a matrix using Gaussian Elimination.
 
 ## Algorithm
 1.Import the required libraries such as NumPy. 
-2.Create the coefficient matrix and constant matrix using NumPy arrays.
+
+
+2.Create the coefficient matrix and constant matrix using NumPy arrays
+
+
 3.Apply Gaussian Elimination to convert the matrix into row echelon form and solve the equations.
+
+
 4.Display the solution of the system of equations.
 
 ## Program:
